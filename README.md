@@ -25,8 +25,8 @@ I enjoy tinkering with NixOS, dotfiles, C++, Dart, and whatever else catches my 
 <a href="https://github.com/Wa1t5/kotoba">
   <img width="410" src="https://github-stats-extended.vercel.app/api/pin/?username=wa1t5&repo=kotoba&theme=catppuccin_mocha" />
 </a>
-<a href="https://github.com/Wa1t5/Tempest">
-  <img width="410" src="https://github-stats-extended.vercel.app/api/pin/?username=wa1t5&repo=Tempest&theme=catppuccin_mocha" />
+<a href="https://github.com/Wa1t5/Hm">
+  <img width="410" src="https://github-stats-extended.vercel.app/api/pin/?username=wa1t5&repo=Hm&theme=catppuccin_mocha" />
 </a>
 <a href="https://github.com/Wa1t5/Magi">
   <img width="410" src="https://github-stats-extended.vercel.app/api/pin/?username=wa1t5&repo=Magi&theme=catppuccin_mocha" />
